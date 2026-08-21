@@ -1,0 +1,11 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+models/*.tflite
+!models/*placeholder*
+.env
+.DS_Store
+*.log
+sync_db.json

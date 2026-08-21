@@ -1,0 +1,70 @@
+{
+  "appName": "ArogyaAI",
+  "tagline": "Your Rural Health Companion",
+  "offline": "Offline Mode",
+  "online": "Online",
+  "home": {
+    "greeting": "Namaste!",
+    "subtitle": "Early disease detection for your family",
+    "checkTB": "Check TB Symptoms",
+    "checkDiabetes": "Check Diabetes Risk",
+    "checkAnaemia": "Check Anaemia",
+    "findHospital": "Find Nearest Hospital",
+    "myReports": "My Reports",
+    "ashaMode": "ASHA Worker Mode",
+    "emergency": "Emergency: 108"
+  },
+  "tb": {
+    "title": "TB Symptom Checker",
+    "q1": "Do you have cough for more than 2 weeks?",
+    "q2": "Do you have fever, especially in evening?",
+    "q3": "Unexplained weight loss?",
+    "q4": "Night sweats?",
+    "q5": "Coughing up blood?",
+    "q6": "Chest pain while breathing?",
+    "q7": "Contact with TB patient?"
+  },
+  "diabetes": {
+    "title": "Diabetes Risk Assessment",
+    "q1": "Age",
+    "q2": "Family history of diabetes?",
+    "q3": "Frequent urination?",
+    "q4": "Excessive thirst?",
+    "q5": "BMI Range",
+    "q6": "Physical activity level",
+    "q7": "Blood pressure high?"
+  },
+  "anaemia": {
+    "title": "Anaemia Detection",
+    "instruction": "Take photo of lower eyelid or nail bed in natural light",
+    "capture": "Capture Photo",
+    "analyzing": "Analyzing pallor..."
+  },
+  "result": {
+    "low": "Low Risk",
+    "moderate": "Moderate Risk",
+    "high": "High Risk",
+    "disclaimer": "This is AI screening only, not a medical diagnosis. Please visit PHC.",
+    "nextSteps": "Next Steps",
+    "save": "Save Report",
+    "share": "Share with ASHA",
+    "findCenter": "Find Nearest Health Centre"
+  },
+  "hospitals": {
+    "title": "Nearby Health Centres",
+    "phc": "Primary Health Centre",
+    "chc": "Community Health Centre",
+    "distance": "km away",
+    "call": "Call",
+    "directions": "Directions"
+  },
+  "common": {
+    "yes": "Yes",
+    "no": "No",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Get Result",
+    "cancel": "Cancel",
+    "years": "years"
+  }
+}
