@@ -1,0 +1,2 @@
+# ArogyaAI-AI-Based-Early-Disease-Detection-System-for-Rural-Areas
+ural areas in India lack access to proper medical diagnosis facilities. Develop an *AI-powered mobile application* that can: - Detect early symptoms of common diseases (TB, Diabetes, Anaemia) - Work in *low internet connectivity* areas - Provide *multilingual support* for regional languages - Connect patients to nearest *government health centres*
