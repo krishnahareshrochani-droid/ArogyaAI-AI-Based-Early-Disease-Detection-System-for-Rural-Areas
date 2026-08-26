@@ -1,0 +1,254 @@
+{
+  "common": {
+    "appName": "ArogyaAI",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "yes": "Yes",
+    "no": "No",
+    "loading": "Loading...",
+    "ok": "OK",
+    "save": "Save",
+    "skip": "Skip",
+    "anonymous": "Anonymous",
+    "continue": "Continue",
+    "done": "Done",
+    "close": "Close",
+    "retry": "Retry",
+    "offline": "You are offline",
+    "online": "Connected",
+    "speak": "Speak",
+    "stop": "Stop",
+    "listen": "Listen",
+    "tapToSpeak": "Tap the microphone and speak your answer",
+    "noInternet": "No internet connection. Working offline."
+  },
+  "onboarding": {
+    "title": "ArogyaAI",
+    "slide1Title": "Check your health at home",
+    "slide1Body": "Answer simple questions to know your risk of TB, Diabetes and Anaemia – no hospital visit needed.",
+    "slide2Title": "Works without internet",
+    "slide2Body": "All checks happen on your phone. Use it in the village even without network.",
+    "slide3Title": "Speak in your language",
+    "slide3Body": "Talk to the app in your own language. The app also reads results aloud for you.",
+    "getStarted": "Get Started"
+  },
+  "language": {
+    "title": "Choose your language",
+    "subtitle": "You can change this later in Settings",
+    "select": "Select"
+  },
+  "profile": {
+    "title": "Your profile",
+    "subtitle": "All fields are optional. We protect your privacy.",
+    "age": "Age",
+    "gender": "Gender",
+    "district": "District",
+    "anonymousMode": "Use anonymous mode (no personal details saved)",
+    "male": "Male",
+    "female": "Female",
+    "other": "Other",
+    "saveProfile": "Save"
+  },
+  "tutorial": {
+    "title": "Quick tutorial",
+    "voiceStep": "Tap the mic and speak your answer in your language.",
+    "symptomStep": "Answer with Yes / No or use the slider.",
+    "resultStep": "See your risk and tap the speaker to hear it."
+  },
+  "home": {
+    "title": "Check your health",
+    "subtitle": "Choose a health check",
+    "tb": "Tuberculosis (TB) Check",
+    "diabetes": "Diabetes Check",
+    "anaemia": "Anaemia Check",
+    "nearby": "Find Health Centre",
+    "education": "Health Education",
+    "ashaMode": "ASHA Worker Mode",
+    "emergency": "Emergency",
+    "history": "My Health Records",
+    "settings": "Settings"
+  },
+  "disease": {
+    "tbTitle": "Tuberculosis (TB) Screening",
+    "tbDesc": "TB is an infection of the lungs. Early detection saves lives.",
+    "diabetesTitle": "Diabetes Screening",
+    "diabetesDesc": "Diabetes is high sugar in the blood. It can be managed early.",
+    "anaemiaTitle": "Anaemia Screening",
+    "anaemiaDesc": "Anaemia is low haemoglobin (low blood strength).",
+    "chooseMethod": "Choose how to check",
+    "symptomBased": "Answer questions",
+    "cameraBased": "Photograph eyelid / nail",
+    "start": "Start Check"
+  },
+  "questions": {
+    "tb": {
+      "coughDuration": "How many days have you had a cough?",
+      "coughBlood": "Do you cough up blood?",
+      "nightSweats": "Do you sweat at night while sleeping?",
+      "weightLoss": "Have you lost weight without trying?",
+      "feverDuration": "How many days have you had fever?",
+      "chestPain": "How bad is your chest pain? (0 none – 10 severe)",
+      "fatigue": "How tired do you feel? (0 none – 10 severe)",
+      "appetiteLoss": "Have you lost your appetite?",
+      "age": "Your age",
+      "tbContact": "Have you been near someone with TB?",
+      "smoking": "Do you smoke or use tobacco?"
+    },
+    "diabetes": {
+      "age": "Your age",
+      "bmi": "Your BMI (calculated from height & weight)",
+      "familyHistory": "Does a parent or sibling have diabetes?",
+      "urinationFreq": "Do you urinate more than usual?",
+      "thirst": "Do you feel very thirsty? (0 none – 10 severe)",
+      "weightLoss": "Have you lost weight without trying?",
+      "fatigue": "How tired do you feel? (0 none – 10 severe)",
+      "blurredVision": "Is your vision sometimes blurry?",
+      "slowHealing": "Do cuts and wounds heal slowly?",
+      "activityLevel": "How active are you? (0 inactive – 10 very active)"
+    },
+    "anaemia": {
+      "fatigue": "How tired do you feel? (0 none – 10 severe)",
+      "skinPaleness": "Do your skin or palms look pale? (0 normal – 10 very pale)",
+      "shortnessBreath": "Do you get short of breath easily?",
+      "dizziness": "How often do you feel dizzy?",
+      "coldExtremities": "Are your hands and feet often cold?",
+      "headache": "How often do you get headaches?",
+      "palpitations": "Do you feel your heart beating fast?",
+      "age": "Your age",
+      "gender": "Your gender",
+      "diet": "Are you vegetarian or non-vegetarian?",
+      "menstrualLoss": "For women: heavy monthly bleeding? (0 none – 10 heavy)"
+    }
+  },
+  "camera": {
+    "title": "Conjunctiva / Nail bed check",
+    "instruction": "In good light, photograph the inside of your lower eyelid or your nail bed.",
+    "capture": "Take Photo",
+    "analyzing": "Analysing colour...",
+    "result": "Estimated haemoglobin",
+    "retake": "Retake",
+    "lowHemoglobin": "Low haemoglobin detected – please also answer the questions."
+  },
+  "result": {
+    "title": "Your Result",
+    "riskLevel": "Risk Level",
+    "low": "Low Risk",
+    "medium": "Medium Risk",
+    "high": "High Risk",
+    "riskPercent": "Risk",
+    "confidence": "Confidence",
+    "contributingFactors": "Main symptoms that increased your risk",
+    "actionSteps": "Immediate steps to take",
+    "diet": "Diet recommendations",
+    "lifestyle": "Lifestyle changes",
+    "disclaimer": "This is a preliminary screening tool only. It is NOT a replacement for a doctor's diagnosis. Please visit a government health centre for confirmation.",
+    "findHospital": "Find nearest hospital",
+    "downloadPdf": "Download PDF report",
+    "shareWhatsapp": "Share with doctor on WhatsApp",
+    "speakResult": "Read result aloud"
+  },
+  "recommendations": {
+    "tb": {
+      "actionSteps": [
+        "Visit the nearest Primary Health Centre for a free sputum test.",
+        "Cover your mouth when coughing; wear a mask at home.",
+        "Eat protein-rich food – you may get ₹500/month under Nikshay Poshan Yojana.",
+        "Complete the full 6-month medicine course if diagnosed."
+      ],
+      "diet": "Eat dal, eggs, milk, green leafy vegetables and fruits daily.",
+      "lifestyle": "Stop smoking and avoid crowded poorly ventilated rooms."
+    },
+    "diabetes": {
+      "actionSteps": [
+        "Get a fasting blood sugar test at a government health centre.",
+        "Walk 30 minutes every day.",
+        "Reduce rice, sugar and fried food.",
+        "Drink water instead of sweet drinks."
+      ],
+      "diet": "Eat whole grains, vegetables, pulses; limit white rice and sweets.",
+      "lifestyle": "Stay active, maintain healthy weight, avoid tobacco and excess alcohol."
+    },
+    "anaemia": {
+      "actionSteps": [
+        "Get a haemoglobin test at the nearest Anganwadi or health centre.",
+        "Take Iron and Folic Acid tablets as advised (free under Anaemic Mukt Bharat).",
+        "Eat iron-rich food with vitamin C (lemon) for better absorption.",
+        "Women with heavy periods should consult a doctor."
+      ],
+      "diet": "Eat spinach, jaggery, dates, ragi, eggs, meat; add lemon to meals.",
+      "lifestyle": "Deworm regularly; avoid tea/coffee with meals; cook in iron pots."
+    }
+  },
+  "nearby": {
+    "title": "Nearby Health Centres",
+    "listView": "List",
+    "mapView": "Map",
+    "phc": "Primary Health Centre",
+    "chc": "Community Health Centre",
+    "districtHospital": "District Hospital",
+    "asha": "ASHA Worker",
+    "distance": "Distance",
+    "openHours": "Open",
+    "services": "Services",
+    "call": "Call",
+    "noResults": "No health centres cached for this area yet.",
+    "locationOff": "Please turn on GPS to find centres near you."
+  },
+  "education": {
+    "title": "Health Education",
+    "subtitle": "Read offline in your language",
+    "prevention": "Disease Prevention",
+    "nutrition": "Nutrition",
+    "sanitation": "Sanitation",
+    "schemes": "Government Schemes",
+    "readMore": "Read"
+  },
+  "emergency": {
+    "title": "Emergency",
+    "sos": "SOS - Call 108 Ambulance",
+    "helpline": "Call 104 Health Helpline",
+    "info": "Emergency Information",
+    "infoBody": "If you have severe breathing trouble, heavy bleeding, or fainting, call 108 immediately. This screen works even without a SIM card.",
+    "police": "Call 100 Police"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "anonymous": "Anonymous mode",
+    "consent": "Cloud sync consent",
+    "deleteData": "Delete all my data",
+    "deleteConfirm": "This will permanently delete all records on this phone. Continue?",
+    "notifications": "Reminders",
+    "about": "About ArogyaAI",
+    "privacy": "Privacy & Data",
+    "consentText": "Allow ArogyaAI to securely send anonymised health records to the government server when internet is available, to help improve rural health services."
+  },
+  "asha": {
+    "title": "ASHA Worker Mode",
+    "login": "Login",
+    "workerId": "Worker ID",
+    "password": "Password",
+    "dashboard": "Village Dashboard",
+    "patients": "My Village Patients",
+    "reports": "Monthly Report (PDF)",
+    "screenings": "Screenings done",
+    "target": "Monthly target",
+    "villageRisk": "Village risk status",
+    "generateReport": "Generate Government Report",
+    "bulkScreen": "New Village Screening"
+  },
+  "notifications": {
+    "followUp": "Follow-up screening reminder",
+    "medication": "Medicine reminder",
+    "vaccination": "Vaccination date",
+    "checkup": "Health check-up reminder",
+    "reminderSet": "Reminder set"
+  },
+  "voice": {
+    "listening": "Listening...",
+    "notAvailable": "Voice input is not available on this device",
+    "error": "Could not understand. Please try again or tap your answer."
+  }
+}

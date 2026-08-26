@@ -1,0 +1,16 @@
+{
+  "name": "ArogyaAI",
+  "displayName": "ArogyaAI",
+  "expo": {
+    "name": "ArogyaAI",
+    "slug": "arogyaai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "permissions": [
+      "CAMERA",
+      "RECORD_AUDIO",
+      "LOCATION",
+      "CALL_PHONE"
+    ]
+  }
+}
